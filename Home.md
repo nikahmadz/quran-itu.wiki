@@ -1,1 +1,1 @@
-Welcome to the Quran-Itu wiki!
+Selamat datang ke laman wiki Quran Itu.
