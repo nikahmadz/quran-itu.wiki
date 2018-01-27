@@ -4,7 +4,7 @@
 
 ***
 
-Perkataan-perkataan ganti nama tersebut ialah:
+**Perkataan-perkataan ganti nama tersebut ialah:**
 
 أَنَا - نَحْنُ - أَنْتَ - أَنْتِ - أَنْتُمَا - أَنْتُمْ - أَنْتُنَّ - هُوَ - هِيَ - هُمَا - هُمْ - هُنَّ - هِيَ -
 
