@@ -1,6 +1,6 @@
-Selamat datang ke laman wiki Quran Itu.
+Selamat datang ke **Laman Wiki Quran Itu**.
 
-Wiki digunakan untuk mencetuskan idea dan mengarang isi kandungan **Quran Itu**, sebelum ianya diterbitkan.
+Wiki ini digunakan untuk mencetuskan idea, mengarang serta membincangkan isi kandungan projek **Quran Itu**, sebelum ianya diterbitkan.
 
 /*:
 To do: Tulis panduan menghantarkan sumbangan
