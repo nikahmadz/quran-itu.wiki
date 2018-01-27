@@ -1,1 +1,1 @@
-[quranitu.blogspot.my](https://quranitu.blogspot.my)
+Layari: [quranitu.blogspot.my](https://quranitu.blogspot.my)
