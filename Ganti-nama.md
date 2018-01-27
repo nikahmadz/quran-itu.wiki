@@ -1,6 +1,6 @@
 # Ketahui semua 13 ganti nama dalam Bahasa Arab al-Quran
 
-**Ganti nama** - dalam Bahasa Arab disebut sebagai - ضَمِيْرُ . Perkataan-perkataan ganti nama dalam **Bahasa Arab al-Quran** ada 13 kesemuanya. **Ganti nama** digunakan untuk merujuk kepada sesuatu (seperti orang, benda, kelakuan, tempat, masa, atau perkara).
+**Ganti nama** - dalam Bahasa Arab disebut sebagai - ضَمِيْرُ . Perkataan-perkataan ganti nama dalam **Bahasa Arab al-Quran** ada 13 kesemuanya. **Ganti nama** digunakan untuk merujuk kepada sesuatu (seperti orang, benda atau perkara).
 
 ***
 
