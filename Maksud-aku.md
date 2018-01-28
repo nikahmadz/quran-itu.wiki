@@ -8,12 +8,14 @@
 ---
 
 **Jenis kata:** Ganti nama
+
 **Sifat kata:** Muzakkar
+
 **Pembilang kata:** Mufrad (1)
 
 **Ganti nama yang boleh dirujuk oleh perkataan ini ialah:** أَنَا - aku
 
-Kata seerti: aku, saya
+**Kata seerti:** aku, saya
 
 ### Contoh penggunaan:
 * "Aku telah melakukan amal kebajikan"
