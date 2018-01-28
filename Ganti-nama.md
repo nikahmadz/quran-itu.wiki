@@ -25,6 +25,7 @@ Perkataan-perkataan ini dibahagikan mengikut ciri-ciri yang dinyatakan di bawah:
 
 **Ganti nama bersifat Jamak** digunakan untuk perkataan-perkataan yang bersifat Jamak yang merujuk kepada banyak orang, benda, atau perkara yang dimaksudkan dalam kata-kata.
 
+-
 
 ## Ganti nama untuk yang berakal
 **Ganti nama untuk yang berakal** digunakan untuk tuhan, manusia, dan makluk-makhluk hidup yang mempunyai akal fikiran.
