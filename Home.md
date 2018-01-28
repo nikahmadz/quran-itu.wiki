@@ -7,5 +7,3 @@ Wiki ini digunakan untuk mencetuskan idea, mengarang serta membincangkan isi kan
 /*:
 To do: Tulis panduan menghantarkan sumbangan
 */
-
-[**Penghargaan dan ucapan Terima kasih**](https://github.com/nikahmadz/Quran-Itu/wiki/Penghargaan-dan-ucapan-Terima-kasih)
