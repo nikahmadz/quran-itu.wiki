@@ -2,7 +2,7 @@
 
 ## Bantu pembangunan projek Quran Itu dengan menyertai kami di Github
 
-**Lawat:** github.com/nikahmadz/Quran-Itu 
+**Lawat:** [github.com/nikahmadz/Quran-Itu ](https://github.com/nikahmadz/Quran-Itu)
 
 Sumbangan idea dan penulisan untuk projek ini amatlah dialu-alukan. Anda boleh menyumbang kepada pembangunan projek ini melalui kaedah-kaedah berikut:
 
@@ -11,3 +11,11 @@ Sumbangan idea dan penulisan untuk projek ini amatlah dialu-alukan. Anda boleh m
 - **Tambah daftar kata, tafsiran, terjemahan kandungan ke dalam bahasa lain** atau sumbangkan idea dan penulisan anda ke dalam [*wiki* projek **Quran Itu** di sini](https://github.com/nikahmadz/Quran-Itu/wiki).
 
 Sumbangan anda akan dimuatkan ke dalam projek **Quran Itu** setelah dikemaskini dan diluluskan oleh penerbit. Terima kasih atas perhatian dan sumbangan anda kepada projek ini. Semoga Allah memberkati usaha dan amalan kita semua. Ameen.
+  
+.  
+.  
+.  
+.  
+.  
+
+[_Lihat halaman_](https://quranitu.blogspot.my/p/membantu.html)
