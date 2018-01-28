@@ -5,7 +5,7 @@
 - [Memulakan bacaan](https://github.com/nikahmadz/Quran-Itu/wiki/Memulakan-bacaan)
 - [Ganti nama](https://github.com/nikahmadz/Quran-Itu/wiki/Ganti-nama)
 ---
-- [3 jenis kata](https://github.com/nikahmadz/Quran-Itu/wiki/tiga-jenis-kata)
+- [3 jenis kata](https://github.com/nikahmadz/Quran-Itu/wiki/3-jenis-kata)
 - [Mengenal kata nama](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-kata-nama)
 - [Bahagian kata nama](https://github.com/nikahmadz/Quran-Itu/wiki/Bahagian-kata-nama)
 
