@@ -8,17 +8,21 @@
 
 أَنَا - نَحْنُ - أَنْتَ - أَنْتِ - أَنْتُمَا - أَنْتُمْ - أَنْتُنَّ - هُوَ - هِيَ - هُمَا - هُمْ - هُنَّ - هِيَ -
 
+**Maksudnya:**
 
-Perkataan-perkataan ini dibahagikan mengikut ciri-ciri yang dinyatakan di bawah:
+aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, dia perempuan, dia berdua, mereka, mereka perempuan, dan ia
 
 
-## Sifat kata
+
+## Perkataan-perkataan ini dibahagikan mengikut ciri-ciri yang dinyatakan di bawah:
+
+### Sifat kata
 **Ganti nama bersifat Muzakkar** digunakan untuk perkataan-perkataan yang bersifat Muzakkar yang secara kebiasaannya merujuk kepada kebanyakan orang, benda-benda dan perkara-perkara secara umum.
 
 **Ganti nama bersifat Muannath** digunakan untuk perkataan-perkataan yang bersifat Muannath yang merujuk kepada nama benda-benda yang tidak berakal, nama benda-benda yang berpasangan, atau merujuk secara khusus kepada orang-orang perempuan.
 
 
-## Jodoh bilangan
+### Jodoh bilangan
 **Ganti nama bersifat Mufrad** digunakan untuk perkataan-perkataan yang bersifat Mufrad yang merujuk kepada satu (1) sahaja orang, benda, atau perkara yang dimaksudkan dalam kata-kata.
 
 **Ganti nama bersifat Muthanna** digunakan untuk perkataan-perkataan yang bersifat Muthanna yang merujuk kepada dua (2) sahaja orang, benda, atau perkara yang dimaksudkan dalam kata-kata.
@@ -27,7 +31,7 @@ Perkataan-perkataan ini dibahagikan mengikut ciri-ciri yang dinyatakan di bawah:
 
 -
 
-## Ganti nama untuk yang berakal
+### Ganti nama untuk yang berakal
 **Ganti nama untuk yang berakal** digunakan untuk tuhan, manusia, dan makluk-makhluk hidup yang mempunyai akal fikiran.
 
 -
@@ -68,7 +72,7 @@ Perkataan-perkataan ini dibahagikan mengikut ciri-ciri yang dinyatakan di bawah:
 
 -
 
-## Ganti nama untuk yang tidak berakal
+### Ganti nama untuk yang tidak berakal
 
 **Ganti nama untuk yang tidak berakal** digunakan untuk benda-benda dan perkara-perkara yang mati, tidak hidup dan tidak berakal. Kadang kala, ganti nama untuk yang tidak berakal turut digunakan ke atas manusia bagi menerangkan sikapnya yang tidak berakal.
 
