@@ -1,3 +1,5 @@
+# Pengenalan kepada Kaedah Belajar Quran Itu 
+
 Laman web - [quranitu.blogspot.my](https://quranitu.blogspot.my) - merupakan salah satu saluran bagi menyampaikan Kaedah Belajar Quran Itu.
 
 **Quran Itu** adalah suatu kaedah untuk belajar **Bahasa Arab al-Quran**. Ia menjelaskan perkataan-perkataan di dalam **Kitab al-Quran** satu persatu dalam **Bahasa Melayu** agar mudah difahami maknanya dan susunan bahasanya.
