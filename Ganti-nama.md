@@ -73,3 +73,11 @@ Perkataan-perkataan ini dibahagikan mengikut ciri-ciri yang dinyatakan di bawah:
 **Ganti nama untuk yang tidak berakal** digunakan untuk benda-benda dan perkara-perkara yang mati, tidak hidup dan tidak berakal. Kadang kala, ganti nama untuk yang tidak berakal turut digunakan ke atas manusia bagi menerangkan sikapnya yang tidak berakal.
 
 هِيَ - bermaksud  **ia**  - merujuk kepada **benda atau perkara** yang dimaksudkan dalam kata-katanya.
+
+.
+.
+.
+.
+.
+
+[_Lihat halaman_](https://quranitu.blogspot.my/2018/01/13-ganti-nama-dalam-bahasa-arab-al-quran.html)
