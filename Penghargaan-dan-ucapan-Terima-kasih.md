@@ -25,4 +25,10 @@ Terima kasih yang tidak terhingga diucapkan buat seluruh [_pasukan pembangun_](h
 Anda mahu turut serta membantu membangunkan projek **Quran Itu**?  
 Sertai usaha berterusan membangunkan projek ini [di sini](http://quranitu.blogspot.com/p/membantu.html).
 
+-
+
+-
+
+-
+
 [_Lihat halaman_](https://quranitu.blogspot.my/p/penghargaan-dan-terima-kasih.html)
