@@ -7,9 +7,11 @@
 ## ganti nama
 ---
 
-**Jenis kata:** Kata nama
-**Sifat kata:** Muzakkar
-**Jodoh bilangan:** Mufrad (1)
+**Jenis kata:** Kata nama  
+
+**Sifat kata:** Muzakkar  
+
+**Pembilang kata:** Mufrad (1)  
 
 **Ganti nama yang boleh dirujuk oleh perkataan ini ialah:** هِيَ - ia
 
