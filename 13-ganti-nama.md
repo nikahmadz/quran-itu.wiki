@@ -19,15 +19,15 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
 .
 
 ### Sifat kata
-- Muzakkar
-- Muannath
+- **Muzakkar** - lelaki
+- **Muannath** - perempuan
 
 .
 
 ### Pembilang kata
-- Mufrad - ialah perkataan berbentuk **satu atau tunggal**.
-- Muthanna - ialah perkataan berbentuk **kembar atau berpasangan**.
-- Jamak - ialah perkataan berbentuk **ramai atau banyak**.
+- **Mufrad** - ialah perkataan berbentuk **satu atau tunggal**.
+- **Muthanna** - ialah perkataan berbentuk **kembar atau berpasangan**.
+- **Jamak** - ialah perkataan berbentuk **ramai atau banyak**.
 
 .
 
