@@ -10,7 +10,8 @@ Ia disampaikan dengan gaya bahasa yang mudah difahami dan tidak membebankan inga
 Matlamat kami membuat **Kaedah Belajar Quran Itu** adalah untuk menyampaikan kefahaman yang jelas dan jitu kepada pembaca dalam menguasai **Bahasa Arab al-Quran**. Semoga dengan itu, pembaca dapat memahami serta menghayati isi kandungan **Kitab al-Quran**, **Hadith** dan kitab-kitab Bahasa Arab lalu memperolehi manafaat yang sangat banyak daripadanya.
 
 **Bacaan selanjutnya**
-- Memulakan bacaan
+- [Memulakan bacaan](https://github.com/nikahmadz/Quran-Itu/wiki/Memulakan-bacaan)
+  
 .  
 .  
 .  
