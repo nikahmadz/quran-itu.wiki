@@ -19,19 +19,15 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
 .
 
 ### Sifat kata
-
-**Ganti nama bersifat Muzakkar** digunakan untuk [perkataan-perkataan yang bersifat Muzakkar](#).
-
-**Ganti nama bersifat Muannath** digunakan untuk [perkataan-perkataan yang bersifat Muannath](#).
+- Muzakkar
+- Muannath
 
 .
 
 ### Pembilang kata
-**Ganti nama bersifat Mufrad** digunakan untuk [perkataan-perkataan yang bersifat Mufrad](#) yang merujuk kepada **satu (1) sahaja** orang, benda, atau perkara yang dimaksudkan dalam kata-kata.
-
-**Ganti nama bersifat Muthanna** digunakan untuk [perkataan-perkataan yang bersifat Muthanna](#) yang merujuk kepada **dua (2) sahaja** orang, benda, atau perkara yang dimaksudkan dalam kata-kata.
-
-**Ganti nama bersifat Jamak** digunakan untuk [perkataan-perkataan yang bersifat Jamak](#) yang merujuk kepada **banyak** orang, benda, atau perkara yang dimaksudkan dalam kata-kata.
+- Mufrad - ialah perkataan berbentuk **satu atau tunggal**.
+- Muthanna - ialah perkataan berbentuk **kembar atau berpasangan**.
+- Jamak - ialah perkataan berbentuk **ramai atau banyak**.
 
 .
 
@@ -82,12 +78,6 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
 **Ganti nama untuk yang tidak berakal** digunakan untuk benda-benda dan perkara-perkara yang mati, tidak hidup dan tidak berakal. Kadang kala, ganti nama untuk yang tidak berakal turut digunakan ke atas manusia bagi menerangkan sikapnya yang tidak berakal.
 
 هِيَ - bermaksud  **ia**  - merujuk kepada **benda atau perkara** yang diperkatakannya.
-
-
-
-?
- yang secara kebiasaannya merujuk kepada kebanyakan orang, benda-benda dan perkara-perkara **secara umum** yang secara kebiasaannya merujuk kepada nama benda-benda yang **tidak berakal**, nama benda-benda yang **berpasangan**, atau merujuk secara khusus kepada **orang-orang perempuan**.
-?
   
 .  
 .  
