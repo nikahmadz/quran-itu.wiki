@@ -18,10 +18,10 @@
 **Kata seerti:** kata ganti, kata ganti nama
 
 ### Contoh penggunaan:
-"Aku adalah ganti nama bagi penutur kata-kata ini."
-"Kami adalah ganti nama. Ia digunakan penulis untuk merujuk kepada kumpulannya."
-"Ganti nama bagi pihak yang tiada dalam perbualan ialah dia."
-"Ganti nama bagi sesuatu benda dan perkara ialah ia."
+* "Aku adalah ganti nama bagi penutur kata-kata ini."
+* "Kami adalah ganti nama. Ia digunakan penulis untuk merujuk kepada kumpulannya."
+* "Ganti nama bagi pihak yang tiada dalam perbualan ialah dia."
+* "Ganti nama bagi sesuatu benda dan perkara ialah ia."
 
 
 ### Baca lebih lanjut mengenai ganti nama
