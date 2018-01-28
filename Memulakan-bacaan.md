@@ -11,5 +11,5 @@ Pembaca dianggap sudah menguasai **Bahasa Melayu** dengan baik. Kami sebaik mung
 -- untuk dikemaskini --
  */
 
-## Bacaan selanjutnya
+## Mulakan bacaan melalui topik-topik awal berikut:
 - [Ganti nama - ضَمِيْرُ](https://quranitu.blogspot.my/2018/01/13-ganti-nama-dalam-bahasa-arab-al-quran.html)
