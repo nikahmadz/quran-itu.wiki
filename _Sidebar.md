@@ -6,5 +6,5 @@
 - [Ganti nama](https://github.com/nikahmadz/Quran-Itu/wiki/Ganti-nama)
 
 # Maksud perkataan
-- [Ganti nama](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-ganti-nama)
+- [Ganti nama](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-Ganti-nama)
 - [Aku](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-Aku)
