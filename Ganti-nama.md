@@ -29,18 +29,17 @@ Perkataan-perkataan ini dibahagikan mengikut ciri-ciri yang dinyatakan di bawah:
 ## Ganti nama untuk yang berakal
 **Ganti nama untuk yang berakal** digunakan untuk tuhan, manusia, dan makluk-makhluk hidup yang mempunyai akal fikiran.
 
+-
 
-
-### **Ganti nama pertama** merujuk kepada **pihak yang berkata** dalam kata-katanya.
+**Ganti nama pertama** merujuk kepada **pihak yang berkata** dalam kata-katanya.
 
 أَنَا - bermaksud  **aku**  - merujuk kepada **diri sendiri**.
 
 نَحْنُ - bermaksud  **kami**  - merujuk kepada **diri sendiri dan semua** yang bersama dengannya.
 
+-
 
-
-
-### **Ganti nama kedua** merujuk kepada **pihak yang mendengar** atau membaca kata-katanya.
+**Ganti nama kedua** merujuk kepada **pihak yang mendengar** atau membaca kata-katanya.
 
 أَنْتَ - bermaksud  **engkau**  - merujuk kepada **seorang pendengar**. (Secara umum, tidak kira lelaki atau perempuan)
 
@@ -52,10 +51,9 @@ Perkataan-perkataan ini dibahagikan mengikut ciri-ciri yang dinyatakan di bawah:
 
 أَنْتُنَّ - bermaksud  **kamu perempuan** - merujuk kepada **pendengar perempuan dan semua perempuan** yang bersama dengannya. (Secara khusus)
 
+-
 
-
-
-### **Ganti nama ketiga** merujuk kepada **pihak luar (pihak ketiga)** yang dimaksudkan dalam kata-katanya.
+**Ganti nama ketiga** merujuk kepada **pihak luar (pihak ketiga)** yang dimaksudkan dalam kata-katanya.
 
 هُوَ - bermaksud  **dia**  - merujuk kepada **seorang individu ketiga**. (Secara umum, tidak kira lelaki atau perempuan)
 
@@ -67,10 +65,10 @@ Perkataan-perkataan ini dibahagikan mengikut ciri-ciri yang dinyatakan di bawah:
 
 هُنَّ - bermaksud  **mereka perempuan** - merujuk kepada **ramai individu ketiga yang perempuan**. (Secara khusus)
 
-
+-
 
 ## Ganti nama untuk yang tidak berakal
 
-### **Ganti nama untuk yang tidak berakal** digunakan untuk benda-benda dan perkara-perkara yang mati, tidak hidup dan tidak berakal. Kadang kala, ganti nama untuk yang tidak berakal turut digunakan ke atas manusia bagi menerangkan sikapnya yang tidak berakal.
+**Ganti nama untuk yang tidak berakal** digunakan untuk benda-benda dan perkara-perkara yang mati, tidak hidup dan tidak berakal. Kadang kala, ganti nama untuk yang tidak berakal turut digunakan ke atas manusia bagi menerangkan sikapnya yang tidak berakal.
 
 هِيَ - bermaksud  **ia**  - merujuk kepada **benda atau perkara** yang dimaksudkan dalam kata-katanya.
