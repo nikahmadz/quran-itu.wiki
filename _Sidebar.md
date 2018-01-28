@@ -13,5 +13,5 @@
 
 # Maksud perkataan
 - [Ganti nama](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-ganti-nama)
----
 - [Aku](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-aku)
+---
