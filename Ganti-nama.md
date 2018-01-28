@@ -31,7 +31,7 @@ Perkataan-perkataan ini dibahagikan mengikut ciri-ciri yang dinyatakan di bawah:
 
 
 
-**Ganti nama pertama** merujuk kepada **pihak yang berkata** dalam kata-katanya.
+### **Ganti nama pertama** merujuk kepada **pihak yang berkata** dalam kata-katanya.
 
 أَنَا - bermaksud  **aku**  - merujuk kepada **diri sendiri**.
 
@@ -40,7 +40,7 @@ Perkataan-perkataan ini dibahagikan mengikut ciri-ciri yang dinyatakan di bawah:
 
 
 
-**Ganti nama kedua** merujuk kepada **pihak yang mendengar** atau membaca kata-katanya.
+### **Ganti nama kedua** merujuk kepada **pihak yang mendengar** atau membaca kata-katanya.
 
 أَنْتَ - bermaksud  **engkau**  - merujuk kepada **seorang pendengar**. (Secara umum, tidak kira lelaki atau perempuan)
 
@@ -55,7 +55,7 @@ Perkataan-perkataan ini dibahagikan mengikut ciri-ciri yang dinyatakan di bawah:
 
 
 
-**Ganti nama ketiga** merujuk kepada **pihak luar (pihak ketiga)** yang dimaksudkan dalam kata-katanya.
+### **Ganti nama ketiga** merujuk kepada **pihak luar (pihak ketiga)** yang dimaksudkan dalam kata-katanya.
 
 هُوَ - bermaksud  **dia**  - merujuk kepada **seorang individu ketiga**. (Secara umum, tidak kira lelaki atau perempuan)
 
@@ -70,6 +70,7 @@ Perkataan-perkataan ini dibahagikan mengikut ciri-ciri yang dinyatakan di bawah:
 
 
 ## Ganti nama untuk yang tidak berakal
-**Ganti nama untuk yang tidak berakal** digunakan untuk benda-benda dan perkara-perkara yang mati, tidak hidup dan tidak berakal. Kadang kala, ganti nama untuk yang tidak berakal turut digunakan ke atas manusia bagi menerangkan sikapnya yang tidak berakal.
+
+### **Ganti nama untuk yang tidak berakal** digunakan untuk benda-benda dan perkara-perkara yang mati, tidak hidup dan tidak berakal. Kadang kala, ganti nama untuk yang tidak berakal turut digunakan ke atas manusia bagi menerangkan sikapnya yang tidak berakal.
 
 هِيَ - bermaksud  **ia**  - merujuk kepada **benda atau perkara** yang dimaksudkan dalam kata-katanya.
