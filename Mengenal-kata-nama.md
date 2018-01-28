@@ -2,7 +2,7 @@
 
 Dengan mudah kita dapat mengenal **kata nama** dengan memperhatikan ciri-ciri berikut. Sekiranya perkataan itu didapati mempunyai satu atau lebih dari tanda-tanda berikut, ia merupakan **kata nama**.
 
-### Tanda-tanda kata nama
+### Tanda-tanda mengenal kata nama
 - Dimulai dengan - الــ - (alif dan lam)
 - Berbaris kasrah - الكَسْرَةُ - (berbaris bawah)
 - Berbaris tanwin - ــًـــٍـــٌـ -
