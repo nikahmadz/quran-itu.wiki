@@ -26,12 +26,12 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
 
 .
 
-### Jodoh bilangan
-**Ganti nama bersifat Mufrad** digunakan untuk [perkataan-perkataan yang bersifat Mufrad](#) yang merujuk kepada satu (1) sahaja orang, benda, atau perkara yang dimaksudkan dalam kata-kata.
+### Pembilang kata
+**Ganti nama bersifat Mufrad** digunakan untuk [perkataan-perkataan yang bersifat Mufrad](#) yang merujuk kepada **satu (1) sahaja** orang, benda, atau perkara yang dimaksudkan dalam kata-kata.
 
-**Ganti nama bersifat Muthanna** digunakan untuk [perkataan-perkataan yang bersifat Muthanna](#) yang merujuk kepada dua (2) sahaja orang, benda, atau perkara yang dimaksudkan dalam kata-kata.
+**Ganti nama bersifat Muthanna** digunakan untuk [perkataan-perkataan yang bersifat Muthanna](#) yang merujuk kepada **dua (2) sahaja** orang, benda, atau perkara yang dimaksudkan dalam kata-kata.
 
-**Ganti nama bersifat Jamak** digunakan untuk [perkataan-perkataan yang bersifat Jamak](#) yang merujuk kepada banyak orang, benda, atau perkara yang dimaksudkan dalam kata-kata.
+**Ganti nama bersifat Jamak** digunakan untuk [perkataan-perkataan yang bersifat Jamak](#) yang merujuk kepada **banyak** orang, benda, atau perkara yang dimaksudkan dalam kata-kata.
 
 .
 
