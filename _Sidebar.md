@@ -3,7 +3,7 @@
 - [Penghargaan](https://github.com/nikahmadz/Quran-Itu/wiki/Penghargaan)
 - [Memberikan bantuan](https://github.com/nikahmadz/Quran-Itu/wiki/Memberikan-bantuan)
 - [Memulakan bacaan](https://github.com/nikahmadz/Quran-Itu/wiki/Memulakan-bacaan)
-- [Ganti nama](https://github.com/nikahmadz/Quran-Itu/wiki/Ganti-nama)
+- [13 ganti nama](https://github.com/nikahmadz/Quran-Itu/wiki/13-ganti-nama)
 ---
 - [3 jenis kata](https://github.com/nikahmadz/Quran-Itu/wiki/3-jenis-kata)
 - [Mengenal kata nama](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-kata-nama)
