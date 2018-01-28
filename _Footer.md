@@ -1,4 +1,4 @@
-## Label
+Label: 
 [Nahu](https://quranitu.blogspot.my/search/label/nahu) - 
 [Maksud perkataan](https://quranitu.blogspot.my/search/label/maksud%20perkataan) - 
 [Kata nama](https://quranitu.blogspot.my/search/label/kata%20nama) - 
