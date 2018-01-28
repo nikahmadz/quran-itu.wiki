@@ -7,6 +7,8 @@
 ---
 - [3 jenis kata](https://github.com/nikahmadz/Quran-Itu/wiki/3-jenis-kata)
 - [Mengenal kata nama](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-kata-nama)
+- [Mengenal kata perbuatan](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-kata-perbuatan)
+- [Mengenal kata sendi](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-kata-sendi)
 - [Bahagian kata nama](https://github.com/nikahmadz/Quran-Itu/wiki/Bahagian-kata-nama)
 
 # Maksud perkataan
