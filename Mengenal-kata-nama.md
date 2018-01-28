@@ -1,8 +1,8 @@
 # Cara berikut membantu anda mengenal kata nama 
 
-Dengan mudah kita dapat mengenal **perkataan-perkataan kata nama** dengan memperhatikan ciri-ciri berikut. Sekiranya perkataan itu didapati mempunyai satu atau lebih dari tanda-tanda berikut, ia merupakan **kata nama**.
+Dengan mudah kita dapat mengenal **kata nama** dengan memperhatikan ciri-ciri berikut. Sekiranya perkataan itu didapati mempunyai satu atau lebih dari tanda-tanda berikut, ia merupakan **kata nama**.
 
-### Ciri-ciri perkataan dari jenis kata nama
+### Ciri-ciri kata nama
 - Dimulai dengan - الــ - (alif dan lam)
 - Berbaris kasrah - الكَسْرَةُ - (berbaris bawah)
 - Berbaris tanwin - ــًـــٍـــٌـ -
