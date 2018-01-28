@@ -10,6 +10,7 @@
 - [Mengenal kata perbuatan](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-kata-perbuatan)
 - [Mengenal kata sendi](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-kata-sendi)
 - [Jenis-jenis kata nama](https://github.com/nikahmadz/Quran-Itu/wiki/Jenis-jenis-kata-nama)
+- [Mengenal sifat kata](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-sifat-kata)
 
 # Maksud perkataan
 - [Ganti nama](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-ganti-nama)
