@@ -20,9 +20,9 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
 
 ### Sifat kata
 
-**Ganti nama bersifat Muzakkar** digunakan untuk [perkataan-perkataan yang bersifat Muzakkar](#) yang secara kebiasaannya merujuk kepada kebanyakan orang, benda-benda dan perkara-perkara secara umum.
+**Ganti nama bersifat Muzakkar** digunakan untuk [perkataan-perkataan yang bersifat Muzakkar](#) yang secara kebiasaannya merujuk kepada kebanyakan orang, benda-benda dan perkara-perkara **secara umum**.
 
-**Ganti nama bersifat Muannath** digunakan untuk [perkataan-perkataan yang bersifat Muannath](#) yang merujuk kepada nama benda-benda yang tidak berakal, nama benda-benda yang berpasangan, atau merujuk secara khusus kepada orang-orang perempuan.
+**Ganti nama bersifat Muannath** digunakan untuk [perkataan-perkataan yang bersifat Muannath](#) yang merujuk kepada nama benda-benda yang **tidak berakal**, nama benda-benda yang **berpasangan**, atau merujuk secara khusus kepada **orang-orang perempuan**.
 
 .
 
