@@ -74,10 +74,10 @@ Perkataan-perkataan ini dibahagikan mengikut ciri-ciri yang dinyatakan di bawah:
 
 هِيَ - bermaksud  **ia**  - merujuk kepada **benda atau perkara** yang dimaksudkan dalam kata-katanya.
 
-.
-.
-.
-.
-.
+.  
+.  
+.  
+.  
+.  
 
 [_Lihat halaman_](https://quranitu.blogspot.my/2018/01/13-ganti-nama-dalam-bahasa-arab-al-quran.html)
