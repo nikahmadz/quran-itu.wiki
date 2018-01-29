@@ -19,15 +19,15 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
 .
 
 ### Sifat kata
-- **Muzakkar** - lelaki
-- **Muannath** - perempuan
+- **Muzakkar** - مُذَكَّرٌ - bermaksud **lelaki**. Ia merujuk kepada sesuatu **secara umum**.
+- **Muannath** - مُؤَنَّثٌ - bermaksud **perempuan**. Ia merujuk kepada **orang perempuan** atau **sesuatu yang kembar atau berpasangan**.
 
 .
 
 ### Pembilang kata
-- **Mufrad** - ialah perkataan berbentuk **satu atau tunggal**.
-- **Muthanna** - ialah perkataan berbentuk **kembar atau berpasangan**.
-- **Jamak** - ialah perkataan berbentuk **ramai atau banyak**.
+- **Mufrad** - merujuk kepada sesuatu yang **tunggal**.
+- **Muthanna** - merujuk kepada sesuatu dalam **gandaan dua**.
+- **Jamak** - merujuk kepada sesuatu yang **banyak atau ramai**.
 
 .
 
