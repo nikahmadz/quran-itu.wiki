@@ -75,7 +75,7 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
 
 ### Ganti nama untuk yang tidak berakal
 
-**Ganti nama untuk yang tidak berakal** digunakan untuk benda-benda dan perkara-perkara yang mati, tidak hidup dan tidak berakal. Kadang kala, ganti nama untuk yang tidak berakal turut digunakan ke atas manusia bagi menerangkan sikapnya yang tidak berakal.
+**Ganti nama untuk yang tidak berakal** digunakan untuk benda-benda dan perkara-perkara yang mati, **tidak hidup dan tidak berakal**. Kadang kala, ganti nama untuk yang tidak berakal turut digunakan ke atas manusia bagi menerangkan sikapnya yang tidak berakal.
 
 هِيَ - bermaksud  **ia**  - merujuk kepada **benda atau perkara** yang diperkatakannya.
   
