@@ -29,6 +29,13 @@
 - Ketahui kesemua 13 ganti nama dalam Bahasa Arab al-Quran
   
 .  
+  
+## Topik-topik carian pembaca
+dhomir  
+maksud perkataan dhomir dalam bahasa melayu  
+ganti nama dalam bahasa arab  
+  
+.  
 .  
 .  
 .  
