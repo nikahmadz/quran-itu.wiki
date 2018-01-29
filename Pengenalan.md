@@ -13,9 +13,7 @@ Matlamat kami membuat **Kaedah Belajar Quran Itu** adalah untuk menyampaikan kef
 - [Memulakan bacaan](https://github.com/nikahmadz/Quran-Itu/wiki/Memulakan-bacaan)
 
 ## Topik-topik carian pembaca
-- pengenalan kepada bahasa arab al-quran
-- belajar bahasa arab mudah
-- bahasa arab al-quran
+pengenalan kepada bahasa arab al-quran, belajar bahasa arab mudah, bahasa arab al-quran
   
 .  
 .  
