@@ -9,9 +9,9 @@
 
 **Jenis kata:** Ganti nama
 
-**Sifat kata:** Muzakkar
+**Sifat kata:** Lelaki / Muzakkar
 
-**Pembilang kata:** Mufrad (1)
+**Pembilang kata:** Tunggal / Mufrad / 1
 
 **Ganti nama yang boleh dirujuk oleh perkataan ini ialah:** أَنَا - aku
 
@@ -23,10 +23,17 @@
 * "Sesungguhnya aku beriman dengan Allah dan hari akhirat"
 * "Bahawa aku adalah orang-orang yang percaya kepada engkau"
 
-### Baca lebih lanjut
+## Baca lebih lanjut
 - Bentuk-bentuk perkataan : Aku - أَنَا
 - Ketahui semua 13 ganti nama dalam Bahasa Arab al-Quran
   
+.  
+  
+## Topik-topik carian pembaca
+ana
+maksud ana dalam bahasa melayu
+aku dalam bahasa arab
+
 .  
 .  
 .  
