@@ -81,9 +81,9 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
   
   
 ## Topik-topik carian pembaca
-dhomir
-maksud perkataan dhomir dalam bahasa melayu
-ganti nama dalam bahasa arab
+dhomir  
+maksud perkataan dhomir dalam bahasa melayu  
+ganti nama dalam bahasa arab  
 
 .  
 .  
