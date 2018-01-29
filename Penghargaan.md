@@ -1,7 +1,7 @@
 # Penghargaan dan ucapan Terima kasih
 
-. بسم الله الرحمن الرحيم . الحمد لله رب العالمين . 
-. والصلاة والسلام على رسول الله وعلى آله وأصحابه أجمعين .
+. بسم الله الرحمن الرحيم . الحمد لله رب العالمين .   
+. والصلاة والسلام على رسول الله وعلى آله وأصحابه أجمعين .   
 
 Alhamdulillah, segala puji-pujian serta penghargaan tertinggi buat Allah, Tuhan sekalian alam, Tuhan yang Maha Tinggi lagi Maha Agung Itu. Solawat dan salam buat Nabi Muhammad yang dikasihi dan disanjungi, serta seluruh ahli keluarga baginda, sahabat-sahabat baginda, para ilmuan, dan guru-guru yang telah banyak berkorban menyampaikan ilmu buat kita semua.
 
