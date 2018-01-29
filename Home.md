@@ -5,6 +5,6 @@ Wiki ini digunakan untuk mencetuskan idea, mengarang serta membincangkan isi kan
 [Lihat status pembangunan kandungan](https://github.com/nikahmadz/Quran-Itu/projects/1)
 
 /*:
-To do: Tulis panduan menghantarkan sumbangan
-- meletakkan terma carian dibawah tajuk "search terms" atau "topik yang dicari"
+#### To do: Tulis panduan menghantarkan sumbangan
 */
+- meletakkan terma carian dibawah tajuk "search terms" atau "topik yang dicari"
