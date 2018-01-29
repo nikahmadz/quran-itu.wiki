@@ -79,6 +79,12 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
 
 هِيَ - bermaksud  **ia**  - merujuk kepada **benda atau perkara** yang diperkatakannya.
   
+  
+## Topik-topik carian pembaca
+dhomir
+maksud perkataan dhomir dalam bahasa melayu
+ganti nama dalam bahasa arab
+
 .  
 .  
 .  
