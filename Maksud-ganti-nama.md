@@ -22,9 +22,10 @@
 * "Kami adalah ganti nama. Ia digunakan penulis untuk merujuk kepada kumpulannya."
 * "Ganti nama bagi pihak yang tiada dalam perbualan ialah dia."
 * "Ganti nama bagi sesuatu benda dan perkara ialah ia."
-
-
-### Baca lebih lanjut mengenai ganti nama
+  
+.
+  
+## Baca lebih lanjut mengenai ganti nama
 - Bentuk-bentuk perkatan: Ganti nama - ضَمِيْرُ
 - Ketahui kesemua 13 ganti nama dalam Bahasa Arab al-Quran
   
