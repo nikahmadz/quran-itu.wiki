@@ -21,6 +21,8 @@ Terima kasih yang tidak terhingga diucapkan buat seluruh [_pasukan pembangun_](h
 * http://www.alfurqan.com.my/
 * http://alfutuhatul-aqliyyah.blogspot.my
 * http://adinawas.com/category/bahasa-arab ([page/9](http://adinawas.com/category/bahasa-arab/page/9))
+* http://www.sabah.edu.my/csm001/tatabahasa.htm
+* https://terjemahmulakhos.wordpress.com/
 * http://prpm.dbp.gov.my/
 * https://ms.wikipedia.org/
 * https://translate.google.com/#ar/en/
