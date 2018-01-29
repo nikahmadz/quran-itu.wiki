@@ -81,162 +81,137 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
 
 ## Jadual ganti nama dalam Bahasa Arab
 
-    <table border="3" cellspacing="1" style="border-collapse: collapse" bordercolor="#111111" width="100%">
-      <tbody><tr>
-        <td width="70%" align="center" colspan="5"><b>
-        Guanakan berdasarkan perkara di bawah</b></td>
-        <td width="16%" align="center" rowspan="3"><b>
-        Maksud</b></td>
-        <td width="14%" align="center" rowspan="3" dir="rtl"><b>
-        <span class="app-arab-normal">الضمير</span></b></td>
-      </tr>
-      <tr>
-        <td width="42%" align="center" colspan="3"><b>
-        Bilangan</b></td>
-        <td width="28%" align="center" colspan="2"><b>
-        Jantina</b></td>
-      </tr>
-      <tr>
-        <td width="14%" align="center">3 / 
-        lebih</td>
-        <td width="14%" align="center">2 
-        orang</td>
-        <td width="14%" align="center">
-        Seorang</td>
-        <td width="14%" align="center">
-        Perempuan</td>
-        <td width="14%" align="center">Lelaki</td>
-      </tr>
-      <tr>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="16%" align="center">Saya</td>
-        <td width="14%" align="center" dir="rtl">
-        <span class="app-arab-normal">أنا</span></td>
-      </tr>
-      <tr>
-        <td width="14%" align="center">
-        <font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">
-        <font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">
-        &nbsp;</td>
-        <td width="14%" align="center">
-        <font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">
-        <font face="Webdings" size="4">a</td>
-        <td width="16%" align="center">
-        Kami</td>
-        <td width="14%" align="center" dir="rtl">
-        
-        <span class="app-arab-normal">نَحْنُ</span></td>
-      </tr>
-
-      <tr>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="16%" align="center">Awak</td>
-        <td width="14%" align="center" dir="rtl">
-        <span class="app-arab-normal">أَنْتَ</span></td>
-      </tr>
-      <tr>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="16%" align="center">Awak</td>
-        <td width="14%" align="center" dir="rtl">
-        <span class="app-arab-normal">أنْتِ</span></td>
-      </tr>
-      <tr>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="16%" align="center">Kamu</td>
-        <td width="14%" align="center" dir="rtl">
-        <span class="app-arab-normal">أنتُمَا</span></td>
-      </tr>
-      <tr>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="16%" align="center">Kamu</td>
-        <td width="14%" align="center" dir="rtl">
-        <span class="app-arab-normal">أنتُمْ</span></td>
-      </tr>
-      <tr>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="16%" align="center">Kamu</td>
-        <td width="14%" align="center" dir="rtl">
-        <span class="app-arab-normal">أنتنَّ</span></td>
-      </tr>
-	  
-      <tr>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="16%" align="center">Dia</td>
-        <td width="14%" align="center" dir="rtl">
-        <p dir="rtl"><span class="app-arab-normal">هُوَ</span></td>
-      </tr>
-      <tr>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="16%" align="center">Dia</td>
-        <td width="14%" align="center" dir="rtl">
-        <span class="app-arab-normal">هِيَ</span></td>
-      </tr>
-      <tr>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="16%" align="center">Mereka</td>
-        <td width="14%" align="center" dir="rtl">
-        <span class="app-arab-normal">هُمَا</span></td>
-      </tr>
-      <tr>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="16%" align="center">Mereka</td>
-        <td width="14%" align="center" dir="rtl">
-        <span class="app-arab-normal">هُمْ</span></td>
-      </tr>
-      <tr>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="14%" align="center"><font face="Webdings" size="4">a</td>
-        <td width="14%" align="center">&nbsp;</td>
-        <td width="16%" align="center">Mereka</td>
-        <td width="14%" align="center" dir="rtl">
-        <span class="app-arab-normal">هُنَّ</span></td>
-      </tr>
-    </tbody></table>
+	<table border="1">
+		  <tbody>
+	<tr>
+			<td colspan="3" width="42%"><b>
+			Bilangan</b></td>
+			<td colspan="2" width="28%"><b>
+			Jantina</b></td>
+			<td rowspan="2" width="16%"><b>
+			Maksud</b></td>
+			<td dir="rtl" rowspan="2" width="14%"><span class="app-arab-normal">ضَمِيْرُ</span></td>
+		  </tr>
+	<tr>
+			<td width="14%">3 / 
+			lebih</td>
+			<td width="14%">2 
+			orang</td>
+			<td width="14%">Seorang</td>
+			<td width="14%">Perempuan</td>
+			<td width="14%">Lelaki</td>
+		  </tr>
+	<tr>
+			<td width="14%"></td>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="16%">Aku</td>
+			<td dir="rtl" width="14%"><span class="app-arab-normal">أَنَا</span></td>
+		  </tr>
+	<tr>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="16%">Kami</td>
+			<td dir="rtl" width="14%"><span class="app-arab-normal">نَحْنُ</span></td>
+		  </tr>
+	<tr>
+			<td width="14%"></td>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="16%">Engkau</td>
+			<td dir="rtl" width="14%"><span class="app-arab-normal">أَنْتَ</span></td>
+		  </tr>
+	<tr>
+			<td width="14%"></td>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"></td>
+			<td width="16%">Engkau (P)</td>
+			<td dir="rtl" width="14%"><span class="app-arab-normal">أَنْتِ</span></td>
+		  </tr>
+	<tr>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="16%">Engkau (2)</td>
+			<td dir="rtl" width="14%"><span class="app-arab-normal">أَنْتُمَا</span></td>
+		  </tr>
+	<tr>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"></td>
+			<td width="14%"></td>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="16%">Kamu</td>
+			<td dir="rtl" width="14%"><span class="app-arab-normal">أَنْتُمْ</span></td>
+		  </tr>
+	<tr>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"></td>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"></td>
+			<td width="16%">Kamu (L)</td>
+			<td dir="rtl" width="14%"><span class="app-arab-normal">أَنْتُنَّ</span></td>
+		  </tr>
+	<tr>
+			<td width="14%"></td>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="16%">Dia</td>
+			<td dir="rtl" width="14%"><div dir="rtl">
+	<span class="app-arab-normal">هُوَ</span></div>
+	</td>
+		  </tr>
+	<tr>
+			<td width="14%"></td>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"></td>
+			<td width="16%">Dia</td>
+			<td dir="rtl" width="14%"><span class="app-arab-normal">هِيَ</span></td>
+		  </tr>
+	<tr>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="16%">Dia (2)</td>
+			<td dir="rtl" width="14%"><span class="app-arab-normal">هُمَا</span></td>
+		  </tr>
+	<tr>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"></td>
+			<td width="14%"></td>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="16%">Mereka</td>
+			<td dir="rtl" width="14%"><span class="app-arab-normal">هُمْ</span></td>
+		  </tr>
+	<tr>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"></td>
+			<td width="14%"></td>
+			<td width="14%"><span style="font-family: &quot;webdings&quot;; font-size: medium;">a</span></td>
+			<td width="14%"></td>
+			<td width="16%">Mereka (P)</td>
+			<td dir="rtl" width="14%"><span class="app-arab-normal">هُنَّ</span></td>
+		  </tr>
+	</tbody></table>
   
 .  
   
