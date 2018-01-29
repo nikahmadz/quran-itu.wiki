@@ -15,7 +15,7 @@ Pembaca dianggap sudah menguasai **Bahasa Melayu** dengan baik. Kami sebaik mung
 - [Ganti nama - ضَمِيْرُ](https://github.com/nikahmadz/Quran-Itu/wiki/Ganti-nama)
 
 ## Topik-topik berkaitan yang dicari pembaca
-- [Pengenalan](https://github.com/nikahmadz/Quran-Itu/wiki/Pengenalan)
+- [Pengenalan kepada Kaedah Belajar Quran Itu](https://github.com/nikahmadz/Quran-Itu/wiki/Pengenalan)
   
 .  
 .  
