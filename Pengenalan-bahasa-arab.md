@@ -5,5 +5,5 @@
 - Makna ungkapan (murakkab, mufid dan wadlo')
 
 /*:
-# To do: http://adinawas.com/belajar-bahasa-arab-dasar-untuk-pemula.html
+Ambil ilmu dari: http://adinawas.com/belajar-bahasa-arab-dasar-untuk-pemula.html
 */
