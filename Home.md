@@ -8,4 +8,7 @@ Wiki ini digunakan untuk mencetuskan idea, mengarang serta membincangkan isi kan
 /*:
 #### To do: Tulis panduan menghantarkan sumbangan
 */
-- meletakkan terma carian dibawah tajuk **"search terms"** atau **"Topik-topik berkaitan yang dicari pembaca"**
+- Tulis daftar kata mengikut format yang disediakan di sini: [post-template/daftar-kata.html](https://github.com/nikahmadz/Quran-Itu/blob/master/blogspot/post-template/daftar-kata.html)
+- Labelkan posting dengan betul
+- Pastikan permalink mengikut format yang betul: /maksud-perkataan-XXX.html
+- Tulis search description dengan baik.
