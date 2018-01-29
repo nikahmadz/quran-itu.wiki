@@ -119,7 +119,28 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
 		<td width="16%">Kami</td>
 		<td dir="rtl" width="14%"><span class="app-arab-normal">نَحْنُ</span></td>
 	  </tr>
+	</table>
+	<table border="1">
+	  <tbody>
 	<tr>
+		<td colspan="3" width="42%"><b>
+		Bilangan</b></td>
+		<td colspan="2" width="28%"><b>
+		Jantina</b></td>
+		<td rowspan="2" width="16%"><b>
+		Maksud</b></td>
+		<td dir="rtl" rowspan="2" width="14%"></td>
+	  </tr>
+	<tr>
+		<td width="14%">3 / 
+		lebih</td>
+		<td width="14%">2 
+		orang</td>
+		<td width="14%">Seorang</td>
+		<td width="14%">Perempuan</td>
+		<td width="14%">Lelaki</td>
+	  </tr>
+	  <tr>
 		<td width="14%"></td>
 		<td width="14%"></td>
 		<td width="14%"><span style="font-family: &quot;webdings&quot;;">a</span></td>
@@ -163,6 +184,27 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
 		<td width="14%"></td>
 		<td width="16%">Kamu (L)</td>
 		<td dir="rtl" width="14%"><span class="app-arab-normal">أَنْتُنَّ</span></td>
+	  </tr>
+	</table>
+	<table border="1">
+	  <tbody>
+	<tr>
+		<td colspan="3" width="42%"><b>
+		Bilangan</b></td>
+		<td colspan="2" width="28%"><b>
+		Jantina</b></td>
+		<td rowspan="2" width="16%"><b>
+		Maksud</b></td>
+		<td dir="rtl" rowspan="2" width="14%"></td>
+	  </tr>
+	<tr>
+		<td width="14%">3 / 
+		lebih</td>
+		<td width="14%">2 
+		orang</td>
+		<td width="14%">Seorang</td>
+		<td width="14%">Perempuan</td>
+		<td width="14%">Lelaki</td>
 	  </tr>
 	<tr>
 		<td width="14%"></td>
