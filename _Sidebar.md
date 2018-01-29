@@ -1,5 +1,5 @@
 # Topik
-- [Laman utama](https://github.com/nikahmadz/Quran-Itu/wiki/)
+- [Laman utama **Wiki**](https://github.com/nikahmadz/Quran-Itu/wiki/)
 - [Pengenalan](https://github.com/nikahmadz/Quran-Itu/wiki/Pengenalan)
 - [Penghargaan](https://github.com/nikahmadz/Quran-Itu/wiki/Penghargaan)
 - [Memberikan bantuan](https://github.com/nikahmadz/Quran-Itu/wiki/Memberikan-bantuan)
