@@ -243,6 +243,12 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
   
 .  
   
+## Baca selanjutnya
+- [Ganti nama pada kata nama](https://github.com/nikahmadz/Quran-Itu/wiki/ganti-nama-pada-kata-nama)
+- [Ganti nama pada kata kerja](https://github.com/nikahmadz/Quran-Itu/wiki/ganti-nama-pada-kata-kerja)
+  
+.  
+  
 ## Topik-topik carian pembaca
 dhomir  
 maksud perkataan dhomir dalam bahasa melayu  
