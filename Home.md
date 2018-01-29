@@ -6,4 +6,5 @@ Wiki ini digunakan untuk mencetuskan idea, mengarang serta membincangkan isi kan
 
 /*:
 To do: Tulis panduan menghantarkan sumbangan
+- meletakkan terma carian dibawah tajuk "search terms" atau "topik yang dicari"
 */
