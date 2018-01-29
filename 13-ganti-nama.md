@@ -123,13 +123,11 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
 	<table border="1">
 	  <tbody>
 	<tr>
-		<td colspan="3" width="42%"><b>
-		Bilangan</b></td>
 		<td colspan="2" width="28%"><b>
 		Jantina</b></td>
-		<td rowspan="2" width="16%"><b>
+		<td width="16%"><b>
 		Maksud</b></td>
-		<td dir="rtl" rowspan="2" width="14%"></td>
+		<td dir="rtl" width="14%"></td>
 	  </tr>
 	<tr>
 		<td width="14%">3 / 
@@ -189,13 +187,11 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
 	<table border="1">
 	  <tbody>
 	<tr>
-		<td colspan="3" width="42%"><b>
-		Bilangan</b></td>
 		<td colspan="2" width="28%"><b>
 		Jantina</b></td>
-		<td rowspan="2" width="16%"><b>
+		<td width="16%"><b>
 		Maksud</b></td>
-		<td dir="rtl" rowspan="2" width="14%"></td>
+		<td dir="rtl" width="14%"></td>
 	  </tr>
 	<tr>
 		<td width="14%">3 / 
