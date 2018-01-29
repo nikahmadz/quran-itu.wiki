@@ -22,7 +22,9 @@
 * "Saksikanlah bagaimana Aku menjadikan"
 * "Sesungguhnya aku beriman dengan Allah dan hari akhirat"
 * "Bahawa aku adalah orang-orang yang percaya kepada engkau"
-
+  
+.  
+  
 ## Baca lebih lanjut
 - Bentuk-bentuk perkataan : Aku - أَنَا
 - Ketahui semua 13 ganti nama dalam Bahasa Arab al-Quran
