@@ -14,6 +14,8 @@ Pembaca dianggap sudah menguasai **Bahasa Melayu** dengan baik. Kami sebaik mung
 ## Mulakan bacaan melalui topik-topik awal berikut
 - [Ganti nama - ضَمِيْرُ](https://github.com/nikahmadz/Quran-Itu/wiki/Ganti-nama)
 
+#### Topik-topik berkaitan yang dicari pembaca
+- [Pengenalan](https://github.com/nikahmadz/Quran-Itu/wiki/Pengenalan)
 .  
 .  
 .  
