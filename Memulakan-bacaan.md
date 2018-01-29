@@ -6,7 +6,7 @@ Pembaca dianggap sudah menguasai **Bahasa Melayu** dengan baik. Kami sebaik mung
 -- untuk dikemaskini --
  */
  
-## Cara menggunakan Quran Itu dengan betul
+## Cara menggunakan laman web Quran Itu dengan betul
 /*:
 -- untuk dikemaskini --
  */
