@@ -7,4 +7,4 @@ Wiki ini digunakan untuk mencetuskan idea, mengarang serta membincangkan isi kan
 /*:
 #### To do: Tulis panduan menghantarkan sumbangan
 */
-- meletakkan terma carian dibawah tajuk "search terms" atau "topik yang dicari"
+- meletakkan terma carian dibawah tajuk **"search terms"** atau **"Topik-topik berkaitan yang dicari pembaca"**
