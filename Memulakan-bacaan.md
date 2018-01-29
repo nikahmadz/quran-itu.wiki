@@ -12,6 +12,7 @@ Pembaca dianggap sudah menguasai **Bahasa Melayu** dengan baik. Kami sebaik mung
  */
 
 ## Mulakan bacaan melalui topik-topik awal berikut
+- [Pengenalan kepada Bahasa Arab al-Quran](https://github.com/nikahmadz/Quran-Itu/wiki/Pengenalan-bahasa-arab)
 - [Ketahui semua 13 ganti nama dalam Bahasa Arab al-Quran](https://github.com/nikahmadz/Quran-Itu/wiki/13-ganti-nama)
 
 ## Topik-topik berkaitan yang dicari pembaca
