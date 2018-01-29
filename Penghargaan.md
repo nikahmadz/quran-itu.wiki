@@ -1,8 +1,8 @@
 # Penghargaan dan ucapan Terima kasih
 
-Alhamdulillah, segala puji-pujian serta penghargaan tertinggi buat Allah, Tuhan Maha Tinggi lagi Maha Agung Itu. Solawat dan salam buat Nabi Muhammad yang dikasihi dan disanjungi, serta seluruh ahli keluarga baginda, sahabat-sahabat baginda, alim ulamak, dan guru-guru yang telah banyak berkorban menyampaikan ilmu buat kita semua.
+Alhamdulillah, segala puji-pujian serta penghargaan tertinggi buat Allah, Tuhan Maha Tinggi lagi Maha Agung Itu. Solawat dan salam buat Nabi Muhammad yang dikasihi dan disanjungi, serta seluruh ahli keluarga baginda, sahabat-sahabat baginda, para ilmuan, dan guru-guru yang telah banyak berkorban menyampaikan ilmu buat kita semua.
 
-Terima kasih yang tidak terhingga diucapkan buat seluruh [_pasukan pembangun_](https://github.com/nikahmadz/Quran-Itu/graphs/contributors) projek ini, ahli keluarga dan sahabat handai yang kuat memberikan sokongan dan dorongan yang baik. Penghargaan dan ucapan terima kasih ini ditujukan buat semua yang telah memberikan amal bakti buat menjayakan projek ini:
+Terima kasih yang tidak terhingga diucapkan buat seluruh [_pasukan pembangun_](https://github.com/nikahmadz/Quran-Itu/graphs/contributors) projek ini, ahli keluarga dan sahabat handai yang kuat memberikan sokongan dan dorongan yang baik. Penghargaan dan ucapan terima kasih ini ditujukan buat semua yang telah mencurahkan bakti buat menjayakan projek ini:
 
 #### Pembangunan projek
 
