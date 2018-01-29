@@ -9,9 +9,9 @@
 
 **Jenis kata:** Kata nama  
 
-**Sifat kata:** Muzakkar  
+**Sifat kata:** Lelaki / Muzakkar  
 
-**Pembilang kata:** Mufrad (1)  
+**Pembilang kata:** Tunggal / Mufrad / 1  
 
 **Ganti nama yang boleh dirujuk oleh perkataan ini ialah:** هِيَ - ia
 
