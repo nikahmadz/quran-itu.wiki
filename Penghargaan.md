@@ -23,6 +23,7 @@ Terima kasih yang tidak terhingga diucapkan buat seluruh [_pasukan pembangun_](h
 * http://adinawas.com/category/bahasa-arab ([page/9](http://adinawas.com/category/bahasa-arab/page/9))
 * http://prpm.dbp.gov.my/
 * https://ms.wikipedia.org/
+* https://translate.google.com/#ar/en/
 * http://www.surah.my/
 * https://sunnah.com/
 
