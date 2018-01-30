@@ -14,6 +14,5 @@
 - [Mengenal sifat kata](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-sifat-kata)
 
 # Maksud perkataan
-- [Ganti nama](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-ganti-nama)
 - [Aku](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-aku)
 ---
