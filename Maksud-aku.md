@@ -1,19 +1,11 @@
 # Maksud perkataan: Aku - أَنَا 
 
-أَنَا - bermaksud aku. Ia digunakan oleh pihak yang berkata untuk merujuk kepada dirinya sendiri.
+أَنَا - bermaksud: **1. aku** - digunakan oleh pihak yang berkata untuk **merujuk kepada dirinya sendiri**.
 
 ---
 ## أَنَا
 ## aku
 ---
-
-**Jenis kata:** Ganti nama  
-
-**Sifat kata:** Lelaki / Muzakkar  
-
-**Pembilang kata:** Tunggal / Mufrad / 1
-
-**Ganti nama yang boleh dirujuk oleh perkataan ini ialah:** أَنَا - aku
 
 **Kata seerti:** aku, saya
 
