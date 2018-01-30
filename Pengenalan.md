@@ -9,13 +9,10 @@ Ia disampaikan dengan gaya bahasa yang mudah difahami dan tidak membebankan inga
 ## Objektif
 Matlamat kami membuat **Kaedah Belajar Quran Itu** adalah untuk menyampaikan kefahaman yang jelas dan jitu kepada pembaca dalam menguasai **Bahasa Arab al-Quran**. Semoga dengan itu, pembaca dapat memahami serta menghayati isi kandungan **Kitab al-Quran**, **Hadith** dan kitab-kitab Bahasa Arab lalu memperolehi manafaat yang sangat banyak daripadanya.
 
-
-
-. بسم الله الرحمن الرحيم . الحمد لله رب العالمين .  
-. والصلاة والسلام على رسول الله وعلى آله وأصحابه أجمعين .  
-
-Teruskanlah bacaan dengan nama Allah dan solawat ke atas Nabi Muhammad.
-
+Teruskanlah bacaan dengan nama Allah dan solawat ke atas Nabi Muhammad.  
+  
+.  
+  
 ## Bacaan selanjutnya
 - [Memulakan bacaan](https://github.com/nikahmadz/Quran-Itu/wiki/Memulakan-bacaan)
 
