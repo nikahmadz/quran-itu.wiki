@@ -7,7 +7,7 @@
 ## ganti nama
 ---
 
-**Jenis kata:** Kata nama  
+**Jenis kata:** Kata nama am / إِسْمُ الْمَعْرِفَةُ  
 
 **Sifat kata:** Lelaki / Muzakkar  
 
