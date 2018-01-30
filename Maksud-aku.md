@@ -9,7 +9,7 @@
 
 **Jenis kata:** Ganti nama / ضَمِيْرُ  
 
-**Sifat kata:** Lelaki / Muzakkar
+**Sifat kata:** Lelaki / Muzakkar / مُذَكَّرٌ
 
 **Pembilang kata:** Tunggal / Mufrad / 1
 
