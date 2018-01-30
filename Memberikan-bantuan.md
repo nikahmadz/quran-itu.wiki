@@ -13,7 +13,7 @@ Sumbangan idea dan penulisan untuk projek ini amatlah dialu-alukan. Anda boleh m
 Sumbangan anda akan dimuatkan ke dalam projek **Quran Itu** setelah dikemaskini dan diluluskan oleh penerbit. Terima kasih atas perhatian dan sumbangan anda kepada projek ini. Semoga Allah memberkati usaha dan amalan kita semua. Ameen.
 
 ## Status projek
-Pada ketika ini, satu-satunya saluran bagi menyampaikan **Kaedah Belajar Quran Itu** adalah melalui laman web ini - [quranitu.blogspot.my](https://quranitu.blogspot.my). Kami telah bercadang untuk memperluaskan lagi medium penyampaian melalui saluran-saluran yang lain termasuk buku, perisian dan sebagainya. Adalah diharapkan, impian tersebut dikurniakan Allah dan tercapai suatu hari nanti. Ameen.
+Pada ketika ini, satu-satunya saluran bagi menyampaikan **Terjemahan Quran Itu** adalah melalui laman web ini - [quranitu.blogspot.my](https://quranitu.blogspot.my). Kami telah bercadang untuk memperluaskan lagi medium penyampaian melalui saluran-saluran yang lain termasuk buku, perisian dan sebagainya. Adalah diharapkan, impian tersebut dikurniakan Allah dan tercapai suatu hari nanti. Ameen.
 
 Ikuti perkembangan bahagian-bahagian berikut:
 
