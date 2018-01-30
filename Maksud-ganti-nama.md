@@ -7,9 +7,9 @@
 ## ganti nama
 ---
 
-**Jenis kata:** Kata nama am / إِسْمُ الْنَّكِرَةُ  
+**Jenis kata:** Kata nama am  
 
-**Sifat kata:** Lelaki / Muzakkar / مُذَكَّرٌ  
+**Sifat kata:** Lelaki / Muzakkar  
 
 **Pembilang kata:** Tunggal / Mufrad / 1  
 
