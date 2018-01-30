@@ -18,7 +18,7 @@ Pembaca dianggap sudah menguasai **Bahasa Melayu** dengan baik. Kami sebaik mung
 - [Ketahui semua 13 ganti nama dalam Bahasa Arab al-Quran](https://github.com/nikahmadz/Quran-Itu/wiki/13-ganti-nama)
 
 ## Topik-topik berkaitan yang dicari pembaca
-- [Pengenalan kepada Kaedah Belajar Quran Itu](https://github.com/nikahmadz/Quran-Itu/wiki/Pengenalan)
+- [Pengenalan kepada Terjemahan Quran Itu](https://github.com/nikahmadz/Quran-Itu/wiki/Pengenalan)
   
 .  
 .  
