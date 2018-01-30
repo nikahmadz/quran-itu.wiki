@@ -1,6 +1,6 @@
 # Maksud perkataan: Aku - أَنَا 
 
-أَنَا - bermaksud: **1. aku** - digunakan oleh pihak yang berkata untuk **merujuk kepada dirinya sendiri**.
+1. - أَنَا - bermaksud **aku** - digunakan oleh pihak yang berkata untuk **merujuk kepada dirinya sendiri**.
 
 ---
 
