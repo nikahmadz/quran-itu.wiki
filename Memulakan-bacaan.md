@@ -1,3 +1,5 @@
+# Mula membaca Terjemahan Quran Itu 
+
 Sebelum mula membaca **Terjemahan Quran Itu**. Ketahui cara serta kaedah-kaedah mudah untuk memahami **Kitab Suci al-Quran** melalui cara yang ditunjukkan di sini. 
 
 ## Keperluan asas sebelum memulakan pembacaan
