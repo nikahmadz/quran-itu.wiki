@@ -1,4 +1,4 @@
-Mula membaca dan belajar dengan **Terjemahan Quran Itu**. Ketahui cara serta kaedah-kaedah mudah untuk memahami **Kitab Suci al-Quran** melalui cara yang ditunjukkan di sini. 
+Sebelum mula membaca **Terjemahan Quran Itu**. Ketahui cara serta kaedah-kaedah mudah untuk memahami **Kitab Suci al-Quran** melalui cara yang ditunjukkan di sini. 
 
 ## Keperluan asas sebelum memulakan pembacaan
 Pembaca dianggap sudah menguasai **Bahasa Melayu** dengan baik. Kami sebaik mungkin cuba menyampaikan dengan menggunakan gaya bahasa yang mudah supaya senang difahami, namun dalam beberapa keadaan tertentu, kami perlu lebih teliti demi menyampaikan maksud dengan tepat. Pembaca perlu mendapatkan bantuan dari guru atau juru bahasa yang baik sekiranya sukar memahami atau menguasai mana-mana bahagian dari **Terjemahan Quran Itu**.
