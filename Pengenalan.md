@@ -1,7 +1,7 @@
 # Pengenalan kepada Terjemahan Quran Itu 
 
-. بسم الله الرحمن الرحيم . الحمد لله رب العالمين .
-. والصلاة والسلام على رسول الله وعلى آله وأصحابه أجمعين .
+. بسم الله الرحمن الرحيم . الحمد لله رب العالمين .  
+. والصلاة والسلام على رسول الله وعلى آله وأصحابه أجمعين .  
 
 Laman web - [quranitu.blogspot.my](https://quranitu.blogspot.my) - merupakan salah satu saluran bagi menyampaikan **Terjemahan Quran Itu**.
 
