@@ -1,19 +1,11 @@
 # Maksud perkataan: Ganti nama - ضَمِيْرُ
 
-ضَمِيْرُ - bermaksud **ganti nama**. Ia merujuk kepada **perkataan-perkataan ganti nama**. Perkataan-perkataan **ganti nama** digunakan untuk merujuk kepada sesuatu (seperti orang, benda atau perkara).
+ضَمِيْرُ - bermaksud **1. ganti nama** - merujuk kepada **perkataan-perkataan ganti nama**. Perkataan-perkataan **ganti nama** digunakan untuk merujuk kepada sesuatu (seperti orang, benda atau perkara).
 
 ---
 ## ضَمِيْرُ
 ## ganti nama
 ---
-
-**Jenis kata:** Kata nama am  
-
-**Sifat kata:** Lelaki / Muzakkar  
-
-**Pembilang kata:** Tunggal / Mufrad / 1  
-
-**Ganti nama yang boleh dirujuk oleh perkataan ini ialah:** هِيَ - ia
 
 **Kata seerti:** kata ganti, kata ganti nama
 
