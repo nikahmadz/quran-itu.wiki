@@ -3,13 +3,11 @@
 أَنَا - bermaksud: **1. aku** - digunakan oleh pihak yang berkata untuk **merujuk kepada dirinya sendiri**.
 
 ---
-## أَنَا
-## aku
----
 
 **Kata seerti:** aku, saya
 
 ### Contoh penggunaan:
+
 * "Aku telah melakukan amal kebajikan"
 * "Saksikanlah bagaimana Aku menjadikan"
 * "Sesungguhnya aku beriman dengan Allah dan hari akhirat"
