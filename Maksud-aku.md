@@ -7,7 +7,7 @@
 ## aku
 ---
 
-**Jenis kata:** Ganti nama
+**Jenis kata:** Ganti nama / ضَمِيْرُ  
 
 **Sifat kata:** Lelaki / Muzakkar
 
