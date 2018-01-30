@@ -25,9 +25,9 @@ aku, kami, engkau, engkau perempuan, engkau berdua, kamu, kamu perempuan, dia, d
 .
 
 ### Pembilang kata
-- **Mufrad** - merujuk kepada sesuatu yang **tunggal**.
-- **Muthanna** - merujuk kepada sesuatu dalam **gandaan dua**.
-- **Jamak** - merujuk kepada sesuatu yang **banyak atau ramai**.
+- **Mufrad** - مُفْرَدٌ - merujuk kepada sesuatu yang **tunggal**.
+- **Muthanna** - مُثَنَّى - merujuk kepada sesuatu dalam **gandaan dua**.
+- **Jamak** - جَمْعٌ - merujuk kepada sesuatu yang **banyak atau ramai**.
 
 .
 
