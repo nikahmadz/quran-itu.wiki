@@ -31,6 +31,7 @@ Terima kasih yang tidak terhingga diucapkan buat seluruh [_pasukan pembangun_](h
 * https://ms.wikipedia.org/
 * https://translate.google.com/#ar/en/
 * http://www.surah.my/
+* http://www.quran.com/
 * https://sunnah.com/
 
 Anda mahu turut serta membantu membangunkan projek **Quran Itu**?  
