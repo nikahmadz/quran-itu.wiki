@@ -16,6 +16,7 @@
 .  
   
 ## Baca lebih lanjut
+- Bentuk-bentuk perkataan: Aku - أَنَا  
 - Ketahui semua 13 ganti nama dalam Bahasa Arab al-Quran
   
 .  
