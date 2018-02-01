@@ -31,4 +31,4 @@ kami dalam bahasa arab
 .  
 .  
 
-[_Lihat halaman_](https://quranitu.blogspot.my/2018/01/maksud-perkataan-kami.html)
+[_Lihat halaman_](https://quranitu.blogspot.my/2018/02/maksud-perkataan-kami.html)
