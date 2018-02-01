@@ -15,4 +15,5 @@
 
 # Maksud perkataan
 - [Aku](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-aku)
+- [Kami](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-kami)
 ---
