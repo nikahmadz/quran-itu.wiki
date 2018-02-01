@@ -8,10 +8,10 @@
 
 ### Contoh penggunaan:
 
-* "Aku telah melakukan amal kebajikan"
-* "Saksikanlah bagaimana Aku menjadikan"
-* "Sesungguhnya aku beriman dengan Allah dan hari akhirat"
-* "Bahawa aku adalah orang-orang yang percaya kepada engkau"
+* "Sesungguhnya **Aku**lah Allah. Tiada tuhan melainkan **Aku**." (Taha 20:14)
+* "**Aku**lah tuhan kamu, yang tertinggi." (An-Naazi'aat 79:24)
+* "**Aku** tidak sekali-kali berlaku zalim kepada hambaKu" (Qaaf 50:29)
+* "Sesungguhnya **aku** hanyalah seorang Rasul pemberi ingatan dan amaran yang terang nyata" (Al-Mulk 67:26)
   
 .  
   
