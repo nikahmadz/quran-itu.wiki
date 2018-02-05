@@ -1,4 +1,4 @@
-# Selamat datang ke bahagian: **Wiki** > **Quran Itu**.
+# Bahagian: **Wiki** > **Quran Itu**.
 
 **Wiki** ini digunakan untuk merancang dan merencana, serta melaporkan perkembangan [**Projek Terjemahan Quran Itu**][github].
 
