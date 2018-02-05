@@ -13,7 +13,7 @@
 - [Jenis-jenis kata nama](https://github.com/nikahmadz/Quran-Itu/wiki/Jenis-jenis-kata-nama)
 - [Mengenal sifat kata](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-sifat-kata)
 
-# Maksud perkataan
+# Halaman baru
 - [Aku](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-aku)
 - [Kami](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-kami)
 - [Dengan](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-dengan)
