@@ -1,14 +1,17 @@
 # Bahagian: **Wiki** > **Quran Itu**.
 
-**Wiki** ini digunakan untuk merancang dan merencana, serta melaporkan perkembangan [**Projek Terjemahan Quran Itu**][github].
+**Wiki** ini digunakan untuk merancang dan merencanakan isi kandungan baharu untuk [**Projek Terjemahan Quran Itu**][github]. Sumbangkan idea dan penulisan disini.
+
+- Baca [panduan ini](https://github.com/nikahmadz/Quran-Itu/wiki/panduan-menyumbang) sebelum menghantarkan sumbangan.
+- [**+ Buka halaman baru**](https://github.com/nikahmadz/Quran-Itu/wiki/_new)
+
+## Status projek
 
 Ikuti perkembangan bahagian-bahagian berikut:
 
 - Bahagian [pembangunan laman web](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Laman-Web)
 - Bahagian [pembangunan blog](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Blog)
 
-**Tambah daftar kata, tafsiran, dan terjemahan kandungan ke dalam bahasa lain** atau sumbangkan idea dan penulisan anda:
- [**+ Buka halaman baru**](https://github.com/nikahmadz/Quran-Itu/wiki/_new)
 
 ---
 
