@@ -1,6 +1,6 @@
 # Selamat datang ke bahagian **Wiki** > **Quran Itu**.
 
-**Wiki** ini digunakan untuk merancang, merencana, serta melaporkan perkembangan [**Projek Terjemahan Quran Itu**][github].
+**Wiki** ini digunakan untuk merancang dan merencana, serta melaporkan perkembangan [**Projek Terjemahan Quran Itu**][github].
 
 Ikuti perkembangan bahagian-bahagian berikut:
 
