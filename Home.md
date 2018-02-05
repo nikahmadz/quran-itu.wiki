@@ -10,9 +10,11 @@ Ikuti perkembangan bahagian-bahagian berikut:
 - Bahagian [pembangunan laman web](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Laman-Web)
 - Bahagian [pembangunan blog](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Blog)
 
-## Membantu membangunkan projek
+---
 
-Anda boleh menambah **daftar kata, tafsiran, terjemahan kandungan ke dalam bahasa lain** atau apa jua bentuk penulisan yang berguna ke dalam projek ini.
+## Menghantarkan sumbangan penulisan
+
+Anda boleh menambah **daftar kata, tafsiran, terjemahan kandungan ke dalam bahasa lain** atau apa jua bentuk penulisan yang berguna ke dalam projek ini disini.
 
 - Baca [panduan ini](https://github.com/nikahmadz/Quran-Itu/wiki/panduan-menyumbang) sebelum menghantarkan sumbangan.
 - [**+ Buka halaman baru**](https://github.com/nikahmadz/Quran-Itu/wiki/_new)
