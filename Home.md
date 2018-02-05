@@ -1,6 +1,6 @@
 # Bahagian: **Wiki** > **Quran Itu**.
 
-**Wiki** ini digunakan untuk merancang dan melaporkan status [**Projek Terjemahan Quran Itu**][github].
+**Wiki** ini digunakan untuk merekodkan status pembangunan [**Projek Terjemahan Quran Itu**][github].
 
 ---
 ## Status projek
