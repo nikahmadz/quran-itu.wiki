@@ -1,7 +1,7 @@
 # Bahagian: **Wiki** > **Quran Itu**.
 
 **Wiki** ini digunakan untuk merancang dan merencanakan isi kandungan baru untuk  
-[**Projek Terjemahan Quran Itu**][github]. Sumbangkan idea dan penulisan disini.
+[**Projek Terjemahan Quran Itu**][github]. Sumbangkan idea dan penulisan anda disini.
 
 - Baca [panduan ini](https://github.com/nikahmadz/Quran-Itu/wiki/panduan-menyumbang) sebelum menghantarkan sumbangan.
 - [**+ Buka halaman baru**](https://github.com/nikahmadz/Quran-Itu/wiki/_new)
