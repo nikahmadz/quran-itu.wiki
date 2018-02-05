@@ -1,22 +1,9 @@
 # Topik
 
-- [Pembangunan laman web](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Laman-Web)
-- [Pembangunan blog](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Blog)
-- [Laman utama **Wiki**](https://github.com/nikahmadz/Quran-Itu/wiki/)
-- [Pengenalan](https://github.com/nikahmadz/Quran-Itu/wiki/Pengenalan)
-- [Penghargaan](https://github.com/nikahmadz/Quran-Itu/wiki/Penghargaan)
-- [Memberikan bantuan](https://github.com/nikahmadz/Quran-Itu/wiki/Memberikan-bantuan)
-- [Memulakan bacaan](https://github.com/nikahmadz/Quran-Itu/wiki/Memulakan-bacaan)
-- [13 ganti nama](https://github.com/nikahmadz/Quran-Itu/wiki/13-ganti-nama)
-
----
-
-- [3 jenis kata](https://github.com/nikahmadz/Quran-Itu/wiki/3-jenis-kata)
-- [Mengenal kata nama](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-kata-nama)
-- [Mengenal kata perbuatan](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-kata-perbuatan)
-- [Mengenal kata sendi](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-kata-sendi)
-- [Jenis-jenis kata nama](https://github.com/nikahmadz/Quran-Itu/wiki/Jenis-jenis-kata-nama)
-- [Mengenal sifat kata](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-sifat-kata)
+- [Laman utama Wiki](https://github.com/nikahmadz/Quran-Itu/wiki/)
+- [Pembangunan Laman Web](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Laman-Web)
+- [Pembangunan Blog](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Blog)
+- [Panduan Penulisan](https://github.com/nikahmadz/Quran-Itu/wiki/Panduan-Penulisan)
 
 ---
 
@@ -31,3 +18,17 @@
  [**+ Buka halaman baru**](https://github.com/nikahmadz/Quran-Itu/wiki/_new)
 
 ---
+
+# Halaman kena lupus
+
+- [Pengenalan](https://github.com/nikahmadz/Quran-Itu/wiki/Pengenalan)
+- [Penghargaan](https://github.com/nikahmadz/Quran-Itu/wiki/Penghargaan)
+- [Memberikan bantuan](https://github.com/nikahmadz/Quran-Itu/wiki/Memberikan-bantuan)
+- [Memulakan bacaan](https://github.com/nikahmadz/Quran-Itu/wiki/Memulakan-bacaan)
+- [13 ganti nama](https://github.com/nikahmadz/Quran-Itu/wiki/13-ganti-nama)
+- [3 jenis kata](https://github.com/nikahmadz/Quran-Itu/wiki/3-jenis-kata)
+- [Mengenal kata nama](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-kata-nama)
+- [Mengenal kata perbuatan](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-kata-perbuatan)
+- [Mengenal kata sendi](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-kata-sendi)
+- [Jenis-jenis kata nama](https://github.com/nikahmadz/Quran-Itu/wiki/Jenis-jenis-kata-nama)
+- [Mengenal sifat kata](https://github.com/nikahmadz/Quran-Itu/wiki/Mengenal-sifat-kata)
