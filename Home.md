@@ -3,9 +3,7 @@
 **Wiki** ini digunakan untuk merekodkan status pembangunan [**Projek Terjemahan Quran Itu**][github].
 
 ---
-## Status projek
-
-Ikuti perkembangan bahagian-bahagian berikut:
+## Perkembangan projek
 
 - Bahagian [pembangunan laman web](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Laman-Web)
 - Bahagian [pembangunan blog](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Blog)
