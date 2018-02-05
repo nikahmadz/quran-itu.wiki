@@ -1,7 +1,8 @@
 # Topik
 
-- [Pembangunan Laman Web](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Laman-Web)
-- [Pembangunan Blog](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Blog)
+- [**Laman utama Wiki**](https://github.com/nikahmadz/Quran-Itu/wiki/)
+- [Pembangunan Laman Web](https://github.com/nikahmadz/Quran-Itu/wiki/Pembangunan-Laman-Web)
+- [Pembangunan Blog](https://github.com/nikahmadz/Quran-Itu/wiki/Pembangunan-Blog)
 - [Panduan Penulisan](https://github.com/nikahmadz/Quran-Itu/wiki/Panduan-Penulisan)
 
 ---
