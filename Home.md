@@ -5,8 +5,8 @@
 ---
 ## Perkembangan projek
 
-- Bahagian [pembangunan laman web](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Laman-Web)
-- Bahagian [pembangunan blog](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Blog)
+- Bahagian [pembangunan laman web](https://github.com/nikahmadz/Quran-Itu/wiki/Pembangunan-Laman-Web)
+- Bahagian [pembangunan blog](https://github.com/nikahmadz/Quran-Itu/wiki/Pembangunan-Blog)
 
 ---
 
