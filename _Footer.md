@@ -1,7 +1,6 @@
-Label: - 
-[Tatabahasa](https://quranitu.blogspot.my/search/label/tatabahasa) - 
-[Kata nama](https://quranitu.blogspot.my/search/label/kata%20nama) - 
-[Ganti nama](https://quranitu.blogspot.my/search/label/ganti%20nama) - 
-[Maksud perkataan](https://quranitu.blogspot.my/search/label/maksud%20perkataan) - 
+[Pengenalan][pengenalan] | [Github][github] | [Wiki][wiki] | [quranitu.blogspot.my][blog]
 
-Layari: [quranitu.blogspot.my](https://quranitu.blogspot.my)
+[pengenalan]: https://nikahmadz.github.io/Quran-Itu/
+[github]: https://nikahmadz.github.io/Quran-Itu/
+[wiki]: https://github.com/nikahmadz/Quran-Itu/wiki
+[blog]: https://quranitu.blogspot.my
