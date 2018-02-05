@@ -22,7 +22,7 @@ Anda boleh menambah **daftar kata, tafsiran, terjemahan kandungan ke dalam bahas
 ---
 
 /*:
-#### To do: Tulis panduan menghantarkan penulisan
+#### Belum siap: Tulis panduan menghantarkan penulisan
 */
 - Tulis daftar kata mengikut format yang disediakan di sini: [post-template/daftar-kata.html](https://github.com/nikahmadz/Quran-Itu/blob/master/blogspot/post-template/daftar-kata.html)
 - Labelkan posting dengan betul
