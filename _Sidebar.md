@@ -18,3 +18,5 @@
 - [Kami](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-kami)
 - [Dengan](https://github.com/nikahmadz/Quran-Itu/wiki/Maksud-dengan)
 ---
+ [+ Buka halaman baru](https://github.com/nikahmadz/Quran-Itu/wiki/_new)
+---
