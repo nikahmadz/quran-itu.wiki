@@ -12,7 +12,7 @@ Ikuti perkembangan bahagian-bahagian berikut:
 
 ---
 
-## Menghantarkan sumbangan penulisan
+## Menghantarkan penulisan
 
 Anda boleh menambah **daftar kata, tafsiran, terjemahan kandungan ke dalam bahasa lain** atau apa jua bentuk penulisan yang berguna ke dalam projek ini disini.
 
