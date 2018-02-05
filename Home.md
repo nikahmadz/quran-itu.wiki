@@ -16,13 +16,13 @@ Ikuti perkembangan bahagian-bahagian berikut:
 
 Anda boleh menambah **daftar kata, tafsiran, terjemahan kandungan ke dalam bahasa lain** atau apa jua bentuk penulisan yang berguna ke dalam projek ini disini.
 
-- Baca [panduan ini](https://github.com/nikahmadz/Quran-Itu/wiki/panduan-menyumbang) sebelum menghantarkan sumbangan.
+- Baca [Panduan Penulisan](https://github.com/nikahmadz/Quran-Itu/wiki/Panduan-Penulisan) sebelum menghantarkan sumbangan baru.
 - [**+ Buka halaman baru**](https://github.com/nikahmadz/Quran-Itu/wiki/_new)
 
 ---
 
 /*:
-#### To do: Tulis panduan menghantarkan sumbangan
+#### To do: Tulis panduan menghantarkan penulisan
 */
 - Tulis daftar kata mengikut format yang disediakan di sini: [post-template/daftar-kata.html](https://github.com/nikahmadz/Quran-Itu/blob/master/blogspot/post-template/daftar-kata.html)
 - Labelkan posting dengan betul
