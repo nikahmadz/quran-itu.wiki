@@ -17,7 +17,4 @@
 - Tulis search description dengan baik.
 
 
-[pengenalan]: https://nikahmadz.github.io/Quran-Itu/
 [github]: https://nikahmadz.github.io/Quran-Itu/
-[wiki]: https://nikahmadz.github.io/Quran-Itu/wiki/
-[blog]: https://quranitu.blogspot.my
