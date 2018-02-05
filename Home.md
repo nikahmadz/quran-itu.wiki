@@ -8,7 +8,7 @@ Ikuti perkembangan bahagian-bahagian berikut:
 - Bahagian [pembangunan blog](https://nikahmadz.github.io/Quran-Itu/wiki/Pembangunan-Blog)
 
 **Tambah daftar kata, tafsiran, dan terjemahan kandungan ke dalam bahasa lain** atau sumbangkan idea dan penulisan anda:
- [+ Buka halaman baru](https://github.com/nikahmadz/Quran-Itu/wiki/_new)
+ [**+ Buka halaman baru**](https://github.com/nikahmadz/Quran-Itu/wiki/_new)
 
 ---
 
